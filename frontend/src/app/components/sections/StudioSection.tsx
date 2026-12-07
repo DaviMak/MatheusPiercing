@@ -1,20 +1,23 @@
+"use client";
 
 import Image from "next/image";
 import styles from "./StudioSection.module.css";
 
+import { BASE_PATH } from "./GaleriaSection";
+
 const studioImages = [
   {
-    src: "/imagens/studio3.jpeg",
+    src: `${BASE_PATH}/imagens/studio3.jpeg`,
     alt: "Visão geral do estúdio Matheus Cruz Piercing Studio",
     className: styles.mainImage,
   },
   {
-    src: "/imagens/studio5.jpeg",
+    src: `${BASE_PATH}/imagens/studio5.jpeg`,
     alt: "Detalhes do ambiente do estúdio",
     className: styles.secondaryImage,
   },
   {
-    src: "/imagens/studio1.jpeg",
+    src: `${BASE_PATH}/imagens/studio1.jpeg`,
     alt: "Espaço de atendimento do estúdio",
     className: styles.secondaryImage,
   },

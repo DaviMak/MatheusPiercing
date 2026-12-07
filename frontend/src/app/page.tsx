@@ -6,6 +6,7 @@ import GaleriaSection from "@/app/components/sections/GaleriaSection";
 import VisagismoSection from "@/app/components/sections/VisagismoSection";
 import DiferencialSection from "@/app/components/sections/DiferencialSection";
 import StudioSection from "@/app/components/sections/StudioSection";
+import FAQSection from "@/app/components/sections/FAQSection";
 
 
 export default function Home() {
@@ -164,31 +165,15 @@ export default function Home() {
         </div>
       </section>
 
-      
-        <VisagismoSection />
-      
+      <VisagismoSection />  
 
-
-      <section
-        id="servicos"
-        className={`${styles.section} ${styles.sectionAlternate}`}
-      >
-        <div className="container">
-          <ServiceSection />
-        </div>
-      </section>
+      <ServiceSection />
 
       <DiferencialSection />
 
-
       <StudioSection />
 
-
-      <section id="faq" className={styles.section}>
-        <div className="container">
-          <h2>Perguntas frequentes</h2>
-        </div>
-      </section>
+      <FAQSection />
 
     </main>
     
