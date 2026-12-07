@@ -4,6 +4,7 @@ import styles from "./page.module.css";
 import ServiceSection from "@/app/components/sections/ServiceSection";
 import GaleriaSection from "@/app/components/sections/GaleriaSection";
 import VisagismoSection from "@/app/components/sections/VisagismoSection";
+import DiferencialSection from "@/app/components/sections/DiferencialSection";
 
 
 export default function Home() {
@@ -32,6 +33,7 @@ export default function Home() {
             <a href="#galeria">Galeria</a>
             <a href="#estudio">Estúdio</a>
             <a href="#contato">Contato</a>
+            <a href="#diferenciais">Diferenciais</a>
           </nav>
 
           <a
@@ -181,6 +183,7 @@ export default function Home() {
         </div>
       </section>
 
+      <DiferencialSection />
 
 
       <section
