@@ -5,6 +5,7 @@ import ServiceSection from "@/app/components/sections/ServiceSection";
 import GaleriaSection from "@/app/components/sections/GaleriaSection";
 import VisagismoSection from "@/app/components/sections/VisagismoSection";
 import DiferencialSection from "@/app/components/sections/DiferencialSection";
+import StudioSection from "@/app/components/sections/StudioSection";
 
 
 export default function Home() {
@@ -36,12 +37,6 @@ export default function Home() {
             <a href="#diferenciais">Diferenciais</a>
           </nav>
 
-          <a
-            href="#contato"
-            className={styles.headerButton}
-          >
-            Agendar
-          </a>
         </div>
       </header>
 
@@ -186,14 +181,8 @@ export default function Home() {
       <DiferencialSection />
 
 
-      <section
-        id="estudio"
-        className={`${styles.section} ${styles.sectionAlternate}`}
-      >
-        <div className="container">
-          <h2>Conheça nosso estúdio</h2>
-        </div>
-      </section>
+      <StudioSection />
+
 
       <section id="faq" className={styles.section}>
         <div className="container">
@@ -201,14 +190,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section
-        id="contato"
-        className={`${styles.section} ${styles.sectionAlternate}`}
-      >
-        <div className="container">
-          <h2>Agende seu atendimento</h2>
-        </div>
-      </section>
     </main>
     
     <footer className={styles.footer}>

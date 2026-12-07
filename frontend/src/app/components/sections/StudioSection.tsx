@@ -1,0 +1,62 @@
+
+import Image from "next/image";
+import styles from "./StudioSection.module.css";
+
+const studioImages = [
+  {
+    src: "/imagens/studio3.jpeg",
+    alt: "Visão geral do estúdio Matheus Cruz Piercing Studio",
+    className: styles.mainImage,
+  },
+  {
+    src: "/imagens/studio5.jpeg",
+    alt: "Detalhes do ambiente do estúdio",
+    className: styles.secondaryImage,
+  },
+  {
+    src: "/imagens/studio1.jpeg",
+    alt: "Espaço de atendimento do estúdio",
+    className: styles.secondaryImage,
+  },
+];
+
+export default function StudioSection() {
+  return (
+    <section id="estudio" className={styles.studio}>
+      <div className={styles.container}>
+        <header className={styles.header}>
+          <span className={styles.eyebrow}>NOSSO ESPAÇO</span>
+
+          <h2>Um espaço pensado para receber você.</h2>
+
+          <p>
+            Cada detalhe do ambiente faz parte da experiência.
+            Conheça o espaço onde realizamos nossos atendimentos
+            com cuidado, atenção e tranquilidade.
+          </p>
+        </header>
+
+        <div className={styles.gallery}>
+          {studioImages.map((image, index) => (
+            <div
+              key={image.src}
+              className={`${styles.imageWrapper} ${image.className}`}
+            >
+              <Image
+                src={image.src}
+                alt={image.alt}
+                fill
+                sizes={
+                  index === 0
+                    ? "(max-width: 650px) 100vw, 65vw"
+                    : "(max-width: 650px) 50vw, 32vw"
+                }
+                className={styles.image}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
