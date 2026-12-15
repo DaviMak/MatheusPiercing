@@ -7,6 +7,7 @@ import DiferencialSection from "@/app/components/sections/DiferencialSection";
 import StudioSection from "@/app/components/sections/StudioSection";
 import FAQSection from "@/app/components/sections/FAQSection";
 import HeaderSection from "@/app/components/sections/HeaderSection";
+import SobreSection from "@/app/components/sections/SobreSection";
 
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
     <main>
 
       <HeaderSection />
+      
 
       <section className={styles.hero}>
         <div className={`container ${styles.heroContent}`}>
@@ -70,69 +72,7 @@ export default function Home() {
 
       <GaleriaSection />
       
-      <section id="sobre" className={styles.about}>
-        <div className={`container ${styles.aboutContent}`}>
-
-            <div className={styles.aboutImage}>
-              <Image
-                src="imagens/matheuscruz.jpeg"
-                alt="Matheus Cruz, profissional de piercing"
-                fill
-                priority
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className={styles.aboutPhoto}
-              />
-            </div>        
-
-          <div className={styles.aboutText}>
-            <span className={styles.aboutEyebrow}>
-              SOBRE MATHEUS CRUZ
-            </span>
-
-            <h2 /*className={styles.font}*/>
-              Experiência, técnica e personalidade em cada detalhe.
-            </h2>
-
-            <p>
-              Atuando como piercer desde 2018, Matheus Cruz construiu
-              uma trajetória marcada pela dedicação à arte da
-              perfuração e pelo cuidado individualizado.
-            </p>
-
-            <p>
-              Com mais de 20 mil clientes atendidos no Brasil e em
-              outros países, seu trabalho vai além da realização de
-              piercings: cada projeto é pensado para valorizar a
-              anatomia, respeitar a personalidade e proporcionar
-              uma experiência segura e acolhedora.
-            </p>
-
-            <div className={styles.aboutStats}>
-              <div>
-                <strong>Exclusividade</strong>
-                <span>Atendimentos personalizados</span>
-              </div>
-
-              <div>
-                <strong>20 mil+</strong>
-                <span>Clientes atendidos</span>
-              </div>
-
-              <div>
-                <strong>14+</strong>
-                <span>Países alcançados</span>
-              </div>
-
-              <div>
-                <strong>300 mi+</strong>
-                <span>Visualizações</span>
-              </div>
-            </div>
-          </div>
-
-
-        </div>
-      </section>
+      <SobreSection />
 
       <VisagismoSection />  
 

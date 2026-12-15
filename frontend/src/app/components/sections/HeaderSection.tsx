@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import styles from "./HeaderSection.module.css";
 
+import { BASE_PATH } from "./GaleriaSection";
+
 const navigationLinks = [
   { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
@@ -48,7 +50,7 @@ export default function Header() {
         <div className={`container ${styles.headerContent}`}>
           <a href="/" className={styles.brand}>
             <Image
-              src="/imagens/logonova.png"
+              src={`${BASE_PATH}/imagens/logonova.png`}
               alt="Matheus Cruz Piercing Studio"
               width={600}
               height={180}
