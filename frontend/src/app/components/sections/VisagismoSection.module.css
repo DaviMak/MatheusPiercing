@@ -19,7 +19,7 @@
   aspect-ratio: 4 / 5;
   overflow: hidden;
   background: #DED7CC;
-}
+} 
 
 .image {
   object-fit: cover;

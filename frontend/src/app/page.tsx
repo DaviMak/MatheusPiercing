@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import styles from "./page.module.css";
 import ServiceSection from "@/app/components/sections/ServiceSection";
@@ -7,41 +6,14 @@ import VisagismoSection from "@/app/components/sections/VisagismoSection";
 import DiferencialSection from "@/app/components/sections/DiferencialSection";
 import StudioSection from "@/app/components/sections/StudioSection";
 import FAQSection from "@/app/components/sections/FAQSection";
+import HeaderSection from "@/app/components/sections/HeaderSection";
 
 
 export default function Home() {
   return ( <>
     <main>
-      <div className={styles.noticeBar}>
-        Atendimento somente com hora marcada
-      </div>
 
-      <header className={styles.header}>
-        <div className={`container ${styles.headerContent}`}>
-          <a href="/" className={styles.brand}>
-            <Image
-              src="imagens/logonova.png"
-              alt="Matheus Cruz Piercing Studio"
-              width={600}
-              height={180}
-              priority
-              className={styles.logo}
-            />
-          </a>
-
-          <nav className={styles.navigation}>
-            <a href="#sobre">Sobre</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#galeria">Galeria</a>
-            <a href="#estudio">Estúdio</a>
-            <a href="#contato">Contato</a>
-            <a href="#diferenciais">Diferenciais</a>
-          </nav>
-
-        </div>
-      </header>
-
-      
+      <HeaderSection />
 
       <section className={styles.hero}>
         <div className={`container ${styles.heroContent}`}>
@@ -101,7 +73,6 @@ export default function Home() {
       <section id="sobre" className={styles.about}>
         <div className={`container ${styles.aboutContent}`}>
 
-          <div className={styles.aboutImage}>
             <div className={styles.aboutImage}>
               <Image
                 src="imagens/matheuscruz.jpeg"
@@ -111,16 +82,14 @@ export default function Home() {
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className={styles.aboutPhoto}
               />
-            </div>
-          </div>
-
+            </div>        
 
           <div className={styles.aboutText}>
             <span className={styles.aboutEyebrow}>
               SOBRE MATHEUS CRUZ
             </span>
 
-            <h2>
+            <h2 /*className={styles.font}*/>
               Experiência, técnica e personalidade em cada detalhe.
             </h2>
 

@@ -30,12 +30,11 @@ export default function StudioSection() {
         <header className={styles.header}>
           <span className={styles.eyebrow}>NOSSO ESPAÇO</span>
 
-          <h2>Um espaço pensado para receber você.</h2>
+          <h2>Um ambiente onde cuidado, beleza e segurança se encontram</h2>
 
           <p>
-            Cada detalhe do ambiente faz parte da experiência.
-            Conheça o espaço onde realizamos nossos atendimentos
-            com cuidado, atenção e tranquilidade.
+            Cada detalhe foi pensado para proporcionar uma experiência tranquila e acolhedora.
+            Com atenção especial desde o primeiro contato ao acompanhamento pós perfuração
           </p>
         </header>
 

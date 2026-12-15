@@ -89,7 +89,7 @@ export default function FAQSection() {
           })}
         </div>
 
-        <div className={styles.contact}>
+        <div id="contato" className={styles.contact}>
           <h3>Ainda tem alguma dúvida?</h3>
 
           <p>

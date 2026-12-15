@@ -102,16 +102,15 @@
 .carouselStage {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
   overflow: hidden;
-  border-radius: 4px;
-  background: #E9E0D3;
+  background: transparent;
   touch-action: pan-y;
   user-select: none;
 }
 
 .carouselImage {
-  object-fit: contain;
+  object-fit: conver;
 }
 
 .navigationButton {
@@ -272,7 +271,7 @@
 
 @media (max-width: 650px) {
   .gallery {
-    padding: 10px 0 80px;
+    padding: 10px 0 10px;
   }
 
   .container {
@@ -301,12 +300,13 @@
   }
 
   .carousel {
-    width: 100%;
-    max-width: 100%;
+    width: 100vw;
+    max-width: none;
+    margin-left: calc(50% - 50vw);
   }
 
   .carouselStage {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 3.5 / 5;
   }
 
   .navigationButton {

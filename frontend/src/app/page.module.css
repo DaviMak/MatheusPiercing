@@ -1,5 +1,11 @@
 
-/* HEADER */
+@import url('https://fonts.googleapis.com');
+
+.font{
+  font-family: 'Cormorant Garamond', sans-serif !important;
+}
+
+
 
 .header {
   width: 100%;

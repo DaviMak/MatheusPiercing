@@ -1,0 +1,211 @@
+.noticeBar {
+  background: var(--color-text);
+  color: white;
+  text-align: center;
+  padding: 9px 15px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.header {
+  width: 100%;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-background);
+  position: relative;
+  z-index: 10;
+}
+
+.headerContent {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 260px;
+  height: auto;
+  object-fit: contain;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navigation a {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.navigation a:hover {
+  color: var(--color-gold);
+}
+
+/* Botão hamburger */
+
+.menuButton {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 23px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Fundo escurecido */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  border: none;
+  background: rgba(25, 24, 22, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+/* Menu lateral */
+
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1001;
+
+  width: min(82vw, 360px);
+  height: 100vh;
+  height: 100dvh;
+
+  background: var(--color-background);
+  padding: 28px 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  transform: translateX(100%);
+  visibility: hidden;
+
+  transition:
+    transform 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.menuHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.menuHeader span {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--color-gold);
+  font-weight: 600;
+}
+
+.closeButton {
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 23px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.mobileNavigation {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.mobileNavigation a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 19px 2px;
+
+  border-bottom: 1px solid var(--color-border);
+
+  color: var(--color-text);
+  font-size: 15px;
+
+  transition: color 0.2s ease;
+}
+
+.mobileNavigation a i {
+  font-size: 11px;
+  color: var(--color-gold);
+}
+
+.mobileNavigation a:hover {
+  color: var(--color-gold);
+}
+
+
+
+/* Estados abertos */
+
+.mobileMenuOpen {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.overlayOpen {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+  .headerContent {
+    min-height: 85px;
+  }
+
+  .logo {
+    width: 220px;
+  }
+
+  .navigation {
+    display: none;
+  }
+
+  .menuButton {
+    display: block;
+  }
+}
+
+@media (max-width: 650px) {
+  .headerContent {
+    min-height: 75px;
+  }
+
+  .logo {
+    width: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobileMenu,
+  .overlay {
+    transition: none;
+  }
+}
