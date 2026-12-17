@@ -8,6 +8,7 @@ import StudioSection from "@/app/components/sections/StudioSection";
 import FAQSection from "@/app/components/sections/FAQSection";
 import HeaderSection from "@/app/components/sections/HeaderSection";
 import SobreSection from "@/app/components/sections/SobreSection";
+import HeroSection from "@/app/components/sections/HeroSection";
 
 
 export default function Home() {
@@ -16,59 +17,7 @@ export default function Home() {
 
       <HeaderSection />
       
-
-      <section className={styles.hero}>
-        <div className={`container ${styles.heroContent}`}>
-          <div className={styles.heroText}>
-            <span className={styles.eyebrow}>
-              Visagismo auricular
-            </span>
-
-            <h1>
-              Sua expressão,
-              <br />
-              sua identidade.
-            </h1>
-
-            <p>
-              Piercing e visagismo auricular em Foz do Iguaçu.
-              Descubra a beleza dos detalhes através de
-              perfurações e joias escolhidas para você.
-            </p>
-
-            <div className={styles.heroActions}>
-              <a
-                href="https://wa.me/5545991151808"
-                className={styles.heroButton}
-              >
-                Agendar pelo WhatsApp
-              </a>
-
-              <a
-                href="#galeria"
-                className={styles.secondaryButton}
-              >
-                Conheça nosso trabalho
-              </a>
-            </div>
-
-            <span className={styles.appointmentNotice}>
-              Atendimento exclusivamente com hora marcada.
-            </span>
-          </div>
-
-          <div id="heroImage" className={styles.heroImage}>
-            <Image
-              src="imagens/joias-9.jpeg"
-              alt="Detalhe de uma joia para piercing"
-              fill
-              priority
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className={styles.featureImage}
-            />
-          </div>
-        </div>
-      </section>
+      <HeroSection />
 
       <GaleriaSection />
       
@@ -97,8 +46,6 @@ export default function Home() {
               loading="lazy" referrerPolicy="strict-origin-when-cross-origin">
             </iframe>
           </div>
-
-            
             <p>📍 Av. José Maria de Brito, 1000 — Sala 102 (Anexo à Lumynah Clínica Estética)</p>
             <p>Foz do Iguaçu - PR</p>
             <div className={styles.footerlegal}>

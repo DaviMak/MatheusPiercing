@@ -68,59 +68,6 @@
   color: white;
 }
 
-/* HERO */
-
-.hero {
-  padding: 72px 0;
-}
-
-.heroContent {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 64px;
-}
-
-.heroText {
-  max-width: 520px;
-}
-
-.eyebrow {
-  display: block;
-  margin-bottom: 28px;
-  color: var(--color-gold);
-  font-size: 11px;
-  letter-spacing: 0.2em;
-}
-
-.heroText h1 {
-  margin-bottom: 24px;
-  font-family: var(--font-heading);
-  font-size: clamp(42px, 5vw, 66px);
-  font-weight: 400;
-  line-height: 1.12;
-}
-
-.heroText p {
-  max-width: 430px;
-  margin-bottom: 32px;
-  color: var(--color-text-muted);
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-.heroImage {
-  position: relative;
-  width: 100%;
-  min-height: 480px;
-  overflow: hidden;
-  background: var(--color-surface-secondary);
-  border-radius: 40px;
-}
-
-.featureImage {
-  object-fit: cover;
-}
 
 /* SEÇÕES PROVISÓRIAS */
 

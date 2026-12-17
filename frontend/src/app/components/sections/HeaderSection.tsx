@@ -48,7 +48,7 @@ export default function Header() {
 
       <header className={styles.header}>
         <div className={`container ${styles.headerContent}`}>
-          <a href="/" className={styles.brand}>
+          <div className={styles.brand}>
             <Image
               src={`${BASE_PATH}/imagens/logonova.png`}
               alt="Matheus Cruz Piercing Studio"
@@ -57,7 +57,7 @@ export default function Header() {
               priority
               className={styles.logo}
             />
-          </a>
+          </div>
 
           {/* Navegação desktop */}
           <nav className={styles.navigation}>

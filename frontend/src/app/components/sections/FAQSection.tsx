@@ -15,14 +15,14 @@ const faqItems: FAQItem[] = [
       "O visagismo auricular é uma abordagem personalizada para a escolha e combinação de piercings e joias, levando em consideração as características únicas da orelha de cada pessoa. O objetivo é criar uma composição harmoniosa que valorize a beleza natural da orelha e reflita o estilo e a personalidade do indivíduo.",
   },
   {
-    question: "O que é visagismo auricular?",
+    question: "Dói muito fazer piercing?",
     answer:
-      "O visagismo auricular é uma abordagem personalizada para a escolha e combinação de piercings e joias, levando em consideração as características únicas da orelha de cada pessoa. O objetivo é criar uma composição harmoniosa que valorize a beleza natural da orelha e reflita o estilo e a personalidade do indivíduo.",
+      "A dor ao fazer um piercing varia de pessoa para pessoa e depende da sensibilidade individual, da localização do piercing e da experiência do profissional. Em geral, a sensação é rápida e momentânea, e muitos clientes relatam que a dor é suportável. O profissional utiliza técnicas adequadas para minimizar o desconforto durante o procedimento.",
   },
   {
-    question: "O que é visagismo auricular?",
+    question: "Quanto tempo leva para cicatrizar um piercing?",
     answer:
-      "O visagismo auricular é uma abordagem personalizada para a escolha e combinação de piercings e joias, levando em consideração as características únicas da orelha de cada pessoa. O objetivo é criar uma composição harmoniosa que valorize a beleza natural da orelha e reflita o estilo e a personalidade do indivíduo.",
+      "O tempo de cicatrização de um piercing varia conforme o local do piercing, a sensibilidade individual e a qualidade do cuidado pós-procedimento. Geralmente, piercings auriculares levam entre 6 a 12 semanas para cicatrizar completamente.",
   },
 ];
 

@@ -119,3 +119,32 @@
   }
 }
 
+@media (max-width: 650px) {
+  .about {
+    padding: 50px 0;
+  }
+
+  .aboutContent {
+    width: 100%;
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .aboutImage {
+    width: 100%;
+    height: 420px;
+    left: auto;
+    transform: none;
+  }
+
+  .aboutText {
+    padding: 0 20px;
+  }
+  .aboutPhoto {
+  border-radius: 0px;
+}
+}
+
